@@ -130,6 +130,7 @@
       scope: 'UI/UX & Event Identity',
       image: 'assets/projects/gdg-kare.jpg',
       imageBg: '#f6f7f9',
+      imagePos: 'center',
       alt: 'GDG On Campus KARE 2025–2026 Signing Off Banner',
       desc: 'Spearheaded UI/UX design and creative identity for GDG On Campus KARE. Crafted clean user flows, event portals, and expressive visual banners across the 2025–2026 community tenure.',
       highlights: [
@@ -148,6 +149,7 @@
       scope: 'Event Branding & Inauguration',
       image: 'assets/projects/aws-kare.jpg',
       imageBg: '#3e1275',
+      imagePos: 'center',
       alt: 'AWS KARE Cloud Clubs Inauguration Banner — 14th March 2026',
       desc: 'Led event branding and inauguration visuals for KARE Cloud Clubs (Powered by AWS). Designed high-impact stage banners, social media launch kits, and campus visual communications.',
       highlights: [
@@ -166,6 +168,7 @@
       scope: 'Motion Graphics & Event Poster',
       image: 'assets/projects/devfest-madurai.jpg',
       imageBg: '#f7f8f6',
+      imagePos: 'center 25%',
       alt: 'DevFest Madurai 2025 Event Visual — Dec 13, 2025',
       desc: 'Crafted motion graphics and expressive event identity visuals for DevFest Madurai 2025 — fusing iconic local Madurai architecture with clean developer typography and energetic motion timing.',
       highlights: [
@@ -184,6 +187,7 @@
       scope: 'Branding & Client Collateral',
       image: 'assets/projects/freelance-work.jpg',
       imageBg: '#f4f4f6',
+      imagePos: 'center top',
       alt: 'Freelance Client Identity & Print Banner Design',
       desc: 'Partnered with clients across industries to deliver clean brand identities, business profile banners, print collateral, and promotional digital creatives built for immediate clarity and trust.',
       highlights: [
@@ -310,6 +314,7 @@
       scope: 'AI / RAG Application',
       image: 'assets/projects/aapki-bhari.jpg',
       imageBg: '#0b4f6c',
+      imagePos: 'center top',
       alt: 'Aapki Bhari — AI-Powered Events Discovery Platform',
       desc: 'Built an AI-driven event discovery and recommendation platform that matches users with hackathons, workshops, concerts, and networking opportunities using RAG, real-time data, and AI Mode search.',
       highlights: [
@@ -328,6 +333,7 @@
       scope: 'Full-Stack Web App (React + Supabase)',
       image: 'assets/projects/startup-copilot.jpg',
       imageBg: '#090c1a',
+      imagePos: 'center top',
       alt: 'Startup Copilot — The AI Copilot to Build and Scale Your Startup',
       desc: 'Developed an AI-powered co-founder web app for startup idea discovery, automated market insights, pitch deck generation, and financial forecasting — turning complex AI evaluations into clean workspace views.',
       highlights: [
@@ -375,6 +381,7 @@
       scope: 'Developer Community',
       image: 'assets/projects/gdg-devfest-team.png',
       imageBg: '#f6f5f2',
+      imagePos: 'center 28%',
       alt: 'Google DevFest Madurai 10th Anniversary Team Stage Photo',
       desc: 'Active contributor in the developer community — bridging UI/UX design for technical platforms at GDG On Campus KARE and supporting live sessions and participants at Google DevFest.',
       highlights: [
@@ -939,13 +946,12 @@
     pills.forEach((pill, i) => pill.classList.toggle('is-active', i === currentProjectIdx));
 
     if (slot) {
-      const isImg = Boolean(p.image);
-      const mediaHtml = isImg
-        ? `<img src="${p.image}" alt="${p.alt}" class="project-preview-img" loading="eager">`
+      const mediaHtml = p.image
+        ? `<img src="${p.image}" alt="${p.alt}" class="project-preview-img" style="object-position: ${p.imagePos || 'center'};" loading="eager">`
         : p.previewSvg;
       slot.innerHTML = `
         <div class="project-body">
-          <div class="project-preview${isImg ? '' : ' project-preview--svg'}"${isImg ? '' : ` style="background: ${p.imageBg || '#0d1224'};"`}>
+          <div class="project-preview" style="background: ${p.imageBg || '#0d1224'};">
             ${mediaHtml}
           </div>
           <div class="project-meta-line">
