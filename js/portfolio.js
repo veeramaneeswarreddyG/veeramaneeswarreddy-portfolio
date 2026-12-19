@@ -939,12 +939,13 @@
     pills.forEach((pill, i) => pill.classList.toggle('is-active', i === currentProjectIdx));
 
     if (slot) {
-      const mediaHtml = p.image
+      const isImg = Boolean(p.image);
+      const mediaHtml = isImg
         ? `<img src="${p.image}" alt="${p.alt}" class="project-preview-img" loading="eager">`
         : p.previewSvg;
       slot.innerHTML = `
         <div class="project-body">
-          <div class="project-preview" style="background: ${p.imageBg || '#0d1224'};">
+          <div class="project-preview${isImg ? '' : ' project-preview--svg'}"${isImg ? '' : ` style="background: ${p.imageBg || '#0d1224'};"`}>
             ${mediaHtml}
           </div>
           <div class="project-meta-line">
