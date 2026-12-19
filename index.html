@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Veera. — Creative Designer &amp; UI/UX</title>
+  <meta name="description" content="Portfolio of Veeramaneeswarreddy Gadikota (Veera) — Creative Designer turning ideas into intuitive, visually compelling digital experiences.">
+  <link rel="icon" type="image/png" sizes="256x256" href="assets/veera-favicon.png?v=2">
+  <link rel="apple-touch-icon" href="assets/veera-favicon.png?v=2">
+  <!-- Clean geometric fallback font solely for glyphs omitted by Aeonik Trial font subset -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/google-ai-theme.css">
+  <link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body>
+
+  <!-- Scroll Timeline Track (6 smooth continuous beats × 100vh) -->
+  <div class="scroll-track" aria-hidden="true"></div>
+
+  <!-- ======================================================================
+       FULL-VIEWPORT OBSIDIAN STAGE WITH IDENTICAL 1440×900 SCALED CANVAS
+       Preserves exact desktop layout on every device size (mobile/tablet/desktop)
+       ====================================================================== -->
+  <div class="portfolio-stage" id="portfolio-stage" data-screen="hero">
+    <div class="stage-canvas" id="stage-canvas">
+
+    <!-- Ambient Shifting Light -->
+    <div class="stage-aura" aria-hidden="true"></div>
+
+    <!-- Hero Watermark (Beat 0 — Wide Letter-Spaced Name) -->
+    <div class="stage-watermark" id="stage-watermark" aria-hidden="true">VEERAMANEESWARREDDY GADIKOTA</div>
+
+    <!-- Shared Hero Cutout Portrait (Zero drop-shadow filter for 120fps glides) -->
+    <div class="portrait-stage" id="portrait-stage" aria-hidden="true">
+      <img
+        src="assets/veera-hero.png"
+        alt="Veera — Veeramaneeswarreddy Gadikota"
+        class="portrait-img"
+        draggable="false"
+      >
+    </div>
+
+    <div class="stage-bottom-fade" aria-hidden="true"></div>
+
+    <!-- Shared Morphing Brand Logo (Glides smoothly from Hero mid-left to Header top-left) -->
+    <button class="logo-btn brand-logo-morph" id="brand-logo-morph" type="button" data-go-screen="hero" aria-label="Veera — Back to Home">
+      <span class="logo-wordmark">Veera<span class="logo-dot">.</span></span>
+    </button>
+
+    <!-- Persistent Top Header Actions (Pure Figma: only underlined RESUME on right) -->
+    <header class="site-header" id="site-header">
+      <div class="header-right">
+        <button class="header-resume-btn" type="button" data-open-resume>RESUME</button>
+      </div>
+    </header>
+
+    <!-- ==================================================================
+         CONTINUOUS SCROLL BEATS HOST
+         ================================================================== -->
+    <main class="screens-host">
+
+      <!-- ================================================================
+           BEAT 0: HERO (Centered Portrait)
+           ================================================================ -->
+      <section class="screen-section is-in-view is-interactive" id="screen-hero" data-screen-id="hero" aria-label="Home">
+        <div class="hero-left-block" id="hero-left-block">
+          <h1 class="hero-logo-anchor" id="hero-logo-anchor" aria-label="Veera.">Veera.</h1>
+          <p class="hero-full-name">Veeramaneeswarreddy<br>Gadikota</p>
+        </div>
+
+        <div class="hero-right-block" id="hero-right-block">
+          <h2 class="hero-role">A Creative Designer</h2>
+          <p class="hero-tagline">Turning Ideas Into Intuitive, Visually<br>Compelling Digital Experiences.</p>
+        </div>
+
+        <div class="scroll-cue" id="scroll-cue" aria-hidden="true">
+          <span>Scroll</span>
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        </div>
+
+        <!-- Bottom Frosted Glass macOS Software Dock (All 8 left | Most Used 5 repeated right) -->
+        <footer class="hero-dock hero-dock--macos" id="hero-dock" aria-label="Software I work with">
+          <div class="dock-caption">I Work With</div>
+
+          <div class="macos-dock-tray" id="macos-dock-tray">
+            <!-- Group 1: All 8 Logos I Work With -->
+            <div class="dock-group dock-group--primary" aria-label="All software I work with">
+              <button class="mac-app-btn" type="button" data-app="Figma" aria-label="Figma">
+                <span class="mac-tooltip">Figma</span>
+                <span class="mac-squircle mac-squircle--pad" style="background: linear-gradient(155deg, #242428 0%, #141416 100%);">
+                  <img src="assets/tools/figma.png" alt="Figma" class="mac-icon-img mac-icon-img--contain">
+                </span>
+              </button>
+
+              <button class="mac-app-btn" type="button" data-app="Framer" aria-label="Framer">
+                <span class="mac-tooltip">Framer</span>
+                <span class="mac-squircle mac-squircle--pad" style="background: linear-gradient(155deg, #16181f 0%, #07080c 100%);">
+                  <img src="assets/tools/framer.png" alt="Framer" class="mac-icon-img mac-icon-img--contain mac-icon-img--invert">
+                </span>
+              </button>
+
+              <button class="mac-app-btn" type="button" data-app="Illustrator" aria-label="Adobe Illustrator">
+                <span class="mac-tooltip">Illustrator</span>
+                <span class="mac-squircle mac-squircle--full" style="background: #330000;">
+                  <img src="assets/tools/illustrator.png" alt="Adobe Illustrator" class="mac-icon-img mac-icon-img--cover">
+                </span>
+              </button>
+
+              <button class="mac-app-btn" type="button" data-app="Photoshop" aria-label="Adobe Photoshop">
+                <span class="mac-tooltip">Photoshop</span>
+                <span class="mac-squircle mac-squircle--full" style="background: #001e36;">
+                  <img src="assets/tools/photoshop.png" alt="Adobe Photoshop" class="mac-icon-img mac-icon-img--cover">
+                </span>
+              </button>
+
+              <button class="mac-app-btn" type="button" data-app="Figma Make" aria-label="Figma Make">
+                <span class="mac-tooltip">Figma Make</span>
+                <span class="mac-squircle mac-squircle--full" style="background: #fcfaf7;">
+                  <img src="assets/tools/figma-make.png" alt="Figma Make" class="mac-icon-img mac-icon-img--cover">
+                </span>
+              </button>
+
+              <button class="mac-app-btn" type="button" data-app="Google Stitch" aria-label="Google Stitch">
+                <span class="mac-tooltip">Google Stitch</span>
+                <span class="mac-squircle mac-squircle--full" style="background: #9aa7f5;">
+                  <img src="assets/tools/google-stitch.png" alt="Google Stitch" class="mac-icon-img mac-icon-img--cover">
+                </span>
+              </button>
+
+              <button class="mac-app-btn" type="button" data-app="Nano Banana" aria-label="Nano Banana">
+                <span class="mac-tooltip">Nano Banana</span>
+                <span class="mac-squircle mac-squircle--pad-sm" style="background: #ffffff;">
+                  <img src="assets/tools/nano-banana.png" alt="Nano Banana" class="mac-icon-img mac-icon-img--contain">
+                </span>
+              </button>
+
+              <button class="mac-app-btn" type="button" data-app="Notion" aria-label="Notion">
+                <span class="mac-tooltip">Notion</span>
+                <span class="mac-squircle mac-squircle--pad-sm" style="background: #ffffff;">
+                  <img src="assets/tools/notion.png" alt="Notion" class="mac-icon-img mac-icon-img--contain">
+                </span>
+              </button>
+            </div>
+
+            <!-- Subtle Translucent macOS Dock Divider -->
+            <span class="mac-dock-divider" aria-hidden="true"></span>
+
+            <!-- Group 2: Most Used Apps Repeated (Figma, Framer, Figma Make, Google Stitch, Notion) -->
+            <div class="dock-group dock-group--secondary" aria-label="Most used apps">
+              <button class="mac-app-btn is-favorite" type="button" data-app="Figma" aria-label="Figma (Most Used)">
+                <span class="mac-tooltip">Figma</span>
+                <span class="mac-squircle mac-squircle--pad" style="background: linear-gradient(155deg, #242428 0%, #141416 100%);">
+                  <img src="assets/tools/figma.png" alt="Figma" class="mac-icon-img mac-icon-img--contain">
+                </span>
+                <span class="mac-dot" aria-hidden="true"></span>
+              </button>
+
+              <button class="mac-app-btn is-favorite" type="button" data-app="Framer" aria-label="Framer (Most Used)">
+                <span class="mac-tooltip">Framer</span>
+                <span class="mac-squircle mac-squircle--pad" style="background: linear-gradient(155deg, #16181f 0%, #07080c 100%);">
+                  <img src="assets/tools/framer.png" alt="Framer" class="mac-icon-img mac-icon-img--contain mac-icon-img--invert">
+                </span>
+                <span class="mac-dot" aria-hidden="true"></span>
+              </button>
+
+              <button class="mac-app-btn is-favorite" type="button" data-app="Figma Make" aria-label="Figma Make (Most Used)">
+                <span class="mac-tooltip">Figma Make</span>
+                <span class="mac-squircle mac-squircle--full" style="background: #fcfaf7;">
+                  <img src="assets/tools/figma-make.png" alt="Figma Make" class="mac-icon-img mac-icon-img--cover">
+                </span>
+                <span class="mac-dot" aria-hidden="true"></span>
+              </button>
+
+              <button class="mac-app-btn is-favorite" type="button" data-app="Google Stitch" aria-label="Google Stitch (Most Used)">
+                <span class="mac-tooltip">Google Stitch</span>
+                <span class="mac-squircle mac-squircle--full" style="background: #9aa7f5;">
+                  <img src="assets/tools/google-stitch.png" alt="Google Stitch" class="mac-icon-img mac-icon-img--cover">
+                </span>
+                <span class="mac-dot" aria-hidden="true"></span>
+              </button>
+
+              <button class="mac-app-btn is-favorite" type="button" data-app="Notion" aria-label="Notion (Most Used)">
+                <span class="mac-tooltip">Notion</span>
+                <span class="mac-squircle mac-squircle--pad-sm" style="background: #ffffff;">
+                  <img src="assets/tools/notion.png" alt="Notion" class="mac-icon-img mac-icon-img--contain">
+                </span>
+                <span class="mac-dot" aria-hidden="true"></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="dock-right-spacer" aria-hidden="true"></div>
+        </footer>
+      </section>
+
+      <!-- ================================================================
+           BEAT 1: WHO'S HERE (Left Glass Panel, Portrait Right)
+           ================================================================ -->
+      <section class="screen-section" id="screen-about" data-screen-id="about" aria-label="Who's Here">
+        <article class="glass-panel left-glass-panel">
+          <div class="figma-heading-row figma-heading-row--closable">
+            <div class="figma-heading-left">
+              <h2 class="figma-heading">Who&rsquo;s Here</h2>
+              <span class="figma-heading-line" aria-hidden="true"></span>
+            </div>
+            <button class="panel-close-btn" type="button" data-go-screen="menu" aria-label="Close Who's Here">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+          </div>
+
+          <div class="panel-tabs" role="tablist" aria-label="About details">
+            <button class="panel-tab is-active" type="button" role="tab" aria-selected="true" data-about-tab="story">Story</button>
+            <button class="panel-tab" type="button" role="tab" aria-selected="false" data-about-tab="experience">Experience</button>
+            <button class="panel-tab" type="button" role="tab" aria-selected="false" data-about-tab="education">Education</button>
+          </div>
+
+          <div class="panel-scroll">
+            <div class="about-pane is-active" id="about-pane-story">
+              <p class="bio-lead">
+                I&rsquo;m <strong>Veeramaneeswarreddy Gadikota</strong> &mdash; everyone calls me <strong>Veera</strong>. A Creative Designer with a graphic design foundation, crafting intuitive web interfaces and compelling digital experiences.
+              </p>
+
+              <blockquote class="bio-quote">
+                &ldquo;Great design sits where clarity meets emotion. I transform ideas into user-centered experiences grounded in clean visual hierarchy.&rdquo;
+              </blockquote>
+
+              <div class="stat-strip">
+                <div class="stat-tile">
+                  <div class="stat-value">50+</div>
+                  <div class="stat-label">Clients Served</div>
+                </div>
+                <div class="stat-tile">
+                  <div class="stat-value">3</div>
+                  <div class="stat-label">Design Roles</div>
+                </div>
+                <div class="stat-tile">
+                  <div class="stat-value">&rsquo;27</div>
+                  <div class="stat-label">KARE B.Tech</div>
+                </div>
+              </div>
+
+              <div class="chip-cloud">
+                <span class="meta-chip">User-Centered Focus</span>
+                <span class="meta-chip">Pixel-Perfect Rigor</span>
+                <span class="meta-chip">Visual Hierarchy</span>
+                <span class="meta-chip">Brand Identity</span>
+                <span class="meta-chip">Motion Craft</span>
+                <span class="meta-chip">Design Systems</span>
+              </div>
+            </div>
+
+            <div class="about-pane" id="about-pane-experience">
+              <div class="editorial-timeline">
+                <div class="tl-item">
+                  <div class="tl-top">
+                    <span class="tl-role">Freelance Creative Designer</span>
+                    <span class="tl-period">Present</span>
+                  </div>
+                  <div class="tl-company">ABC Creative Studio</div>
+                  <p class="tl-desc">Designed brand identities and promotional materials for over 50+ clients across diverse industries, including logo systems and digital campaign kits.</p>
+                </div>
+
+                <div class="tl-item">
+                  <div class="tl-top">
+                    <span class="tl-role">Graphic Designer</span>
+                    <span class="tl-period">2026 &ndash; Present</span>
+                  </div>
+                  <div class="tl-company">AWS Student Builder Groups</div>
+                  <p class="tl-desc">Leading visual design for AWS student tech initiatives &mdash; event posters, hackathon banners, speaker creatives, and visual communications.</p>
+                </div>
+
+                <div class="tl-item">
+                  <div class="tl-top">
+                    <span class="tl-role">UI/UX Designer</span>
+                    <span class="tl-period">2025 &ndash; 2026</span>
+                  </div>
+                  <div class="tl-company">GDG On Campus KARE</div>
+                  <p class="tl-desc">Spearheaded UI/UX design and creative identity for Google Developer Groups at KARE, crafting web interfaces, user flows, and interactive event portals.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-pane" id="about-pane-education">
+              <div class="edu-card">
+                <div class="edu-years">2023 &ndash; 2027</div>
+                <div class="edu-degree">Bachelor of Technology (B.Tech)</div>
+                <div class="edu-school">Kalasalingam Academy of Research and Education (KARE)</div>
+                <p class="tl-desc" style="margin-bottom: 14px;">
+                  Blending engineering fundamentals with human-centered design. Active leader across campus tech communities in UI/UX and visual communications.
+                </p>
+                <div class="chip-cloud">
+                  <span class="meta-chip">GDG On Campus KARE</span>
+                  <span class="meta-chip">AWS Student Builders</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- ================================================================
+           BEAT 2: STAGGERED GLASS PILL MENU (Portrait Left)
+           ================================================================ -->
+      <section class="screen-section" id="screen-menu" data-screen-id="menu" aria-label="Explore Menu">
+        <nav class="menu-pills-cluster" aria-label="Section navigation">
+          <button class="menu-pill" type="button" data-offset="1" data-go-screen="about">
+            <span class="menu-pill-index">01</span>
+            <span>Who&rsquo;s Here</span>
+            <span class="arrow-icon" aria-hidden="true">
+              <svg width="34" height="14" viewBox="0 0 34 14" fill="none"><path d="M1 7H32.5M27 1.5L32.5 7L27 12.5" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </button>
+
+          <button class="menu-pill" type="button" data-offset="2" data-go-screen="skills">
+            <span class="menu-pill-index">02</span>
+            <span>Skills</span>
+            <span class="arrow-icon" aria-hidden="true">
+              <svg width="34" height="14" viewBox="0 0 34 14" fill="none"><path d="M1 7H32.5M27 1.5L32.5 7L27 12.5" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </button>
+
+          <button class="menu-pill" type="button" data-offset="3" data-go-screen="projects">
+            <span class="menu-pill-index">03</span>
+            <span>Projects</span>
+            <span class="arrow-icon" aria-hidden="true">
+              <svg width="34" height="14" viewBox="0 0 34 14" fill="none"><path d="M1 7H32.5M27 1.5L32.5 7L27 12.5" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </button>
+
+          <button class="menu-pill" type="button" data-offset="4" data-go-screen="contact">
+            <span class="menu-pill-index">04</span>
+            <span>Say Hello</span>
+            <span class="arrow-icon" aria-hidden="true">
+              <svg width="34" height="14" viewBox="0 0 34 14" fill="none"><path d="M1 7H32.5M27 1.5L32.5 7L27 12.5" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </button>
+        </nav>
+      </section>
+
+      <!-- ================================================================
+           BEAT 3: SKILLS CAPSULES (Centered Portrait — No Side Container!)
+           Capsules burst smoothly from behind Veera; hover reveals story
+           ================================================================ -->
+      <section class="screen-section" id="screen-skills" data-screen-id="skills" aria-label="Skills">
+        <!-- Capsules are mounted organically by js/portfolio.js -->
+        <div class="skills-orbit-stage" id="skills-orbit-stage"></div>
+
+        <div class="skills-hint-pill" id="skills-hint-pill">
+          <span>Hover a skill to explore</span>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           BEAT 4: PROJECTS (Left Glass Panel, Portrait Right)
+           ================================================================ -->
+      <section class="screen-section" id="screen-projects" data-screen-id="projects" aria-label="Projects">
+        <article class="glass-panel left-glass-panel">
+          <div class="figma-heading-row figma-heading-row--closable">
+            <div class="figma-heading-left">
+              <h2 class="figma-heading" id="project-heading-text">GDG On Campus</h2>
+              <span class="figma-heading-line" aria-hidden="true"></span>
+            </div>
+            <button class="panel-close-btn" type="button" data-go-screen="menu" aria-label="Close Projects">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+          </div>
+
+          <div class="project-selector">
+            <div class="project-index-pills" id="project-index-pills" role="tablist" aria-label="Select project">
+              <button class="project-idx-btn is-active" type="button" data-project-idx="0">01</button>
+              <button class="project-idx-btn" type="button" data-project-idx="1">02</button>
+              <button class="project-idx-btn" type="button" data-project-idx="2">03</button>
+              <button class="project-idx-btn" type="button" data-project-idx="3">04</button>
+            </div>
+            <div class="project-arrows">
+              <button class="icon-circle-btn" type="button" id="project-prev-btn" aria-label="Previous project">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <button class="icon-circle-btn" type="button" id="project-next-btn" aria-label="Next project">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="panel-scroll" id="project-content-slot"></div>
+        </article>
+      </section>
+
+      <!-- ================================================================
+           BEAT 5: SAY HELLO (Ultra-Fast Liquid Glass, Portrait Centered)
+           ================================================================ -->
+      <section class="screen-section" id="screen-contact" data-screen-id="contact" aria-label="Say Hello">
+        <div class="contact-center-wrap">
+          <div class="contact-glass-card">
+            <div class="figma-heading-row figma-heading-row--closable" style="margin-bottom: 16px;">
+              <div class="figma-heading-left">
+                <h2 class="figma-heading figma-heading--xl">Say Hello</h2>
+                <span class="figma-heading-line figma-heading-line--xl" aria-hidden="true"></span>
+              </div>
+              <button class="panel-close-btn panel-close-btn--lg" type="button" data-go-screen="menu" aria-label="Close Say Hello">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+              </button>
+            </div>
+
+            <div class="contact-grid">
+              <div>
+                <p class="contact-intro">
+                  Have a product, brand identity, or digital experience in mind? Drop a note and let&rsquo;s craft something intuitive and unforgettable together.
+                </p>
+
+                <div class="contact-channels">
+                  <div class="channel-row">
+                    <a href="mailto:veeramaneeswarreddygadikota@gmail.com" class="channel-left" style="text-decoration: none; flex: 1;">
+                      <span class="channel-icon" style="color: #9db4ff;">@</span>
+                      <span style="min-width: 0;">
+                        <div class="channel-label">Email</div>
+                        <div class="channel-value">veeramaneeswarreddygadikota@gmail.com</div>
+                      </span>
+                    </a>
+                    <button class="copy-pill" type="button" data-copy="veeramaneeswarreddygadikota@gmail.com">Copy</button>
+                  </div>
+
+                  <a href="https://wa.me/918639449224" target="_blank" rel="noopener noreferrer" class="channel-row">
+                    <div class="channel-left">
+                      <span class="channel-icon" style="color: #6ee7b7;">+91</span>
+                      <div>
+                        <div class="channel-label">Phone / WhatsApp</div>
+                        <div class="channel-value">+91 8639449224</div>
+                      </div>
+                    </div>
+                    <span class="arrow-icon" aria-hidden="true" style="color: rgba(255,255,255,0.5);">
+                      <svg width="20" height="12" viewBox="0 0 26 12" fill="none"><path d="M1 6H24.5M20 1.5L24.5 6L20 10.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </a>
+
+                  <a href="https://linkedin.com/in/veeramaneeswarreddygadikota" target="_blank" rel="noopener noreferrer" class="channel-row">
+                    <div class="channel-left">
+                      <span class="channel-icon" style="color: #93c5fd;">in</span>
+                      <div style="min-width: 0;">
+                        <div class="channel-label">LinkedIn</div>
+                        <div class="channel-value">veeramaneeswarreddygadikota</div>
+                      </div>
+                    </div>
+                    <span class="arrow-icon" aria-hidden="true" style="color: rgba(255,255,255,0.5);">
+                      <svg width="20" height="12" viewBox="0 0 26 12" fill="none"><path d="M1 6H24.5M20 1.5L24.5 6L20 10.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </a>
+                </div>
+              </div>
+
+              <form class="hello-form" id="hello-form">
+                <div class="form-row-2">
+                  <div class="field-group">
+                    <label for="hello-name">Your Name</label>
+                    <input type="text" id="hello-name" class="field-input" placeholder="Alex Rivera" required>
+                  </div>
+                  <div class="field-group">
+                    <label for="hello-email">Your Email</label>
+                    <input type="email" id="hello-email" class="field-input" placeholder="alex@studio.com" required>
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <label id="hello-type-label">Project Scope</label>
+                  <div class="custom-select" id="project-scope-select">
+                    <input type="hidden" id="hello-type" value="UI/UX Web & Mobile Design">
+                    <button type="button" class="custom-select-trigger" id="scope-trigger" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="hello-type-label">
+                      <span class="custom-select-value">UI/UX Web &amp; Mobile Design</span>
+                      <svg class="custom-select-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                      </svg>
+                    </button>
+                    <ul class="custom-select-menu" role="listbox" aria-labelledby="hello-type-label">
+                      <li class="custom-select-option is-selected" role="option" aria-selected="true" tabindex="-1" data-value="UI/UX Web & Mobile Design">UI/UX Web &amp; Mobile Design</li>
+                      <li class="custom-select-option" role="option" aria-selected="false" tabindex="-1" data-value="Brand Identity & Guidelines">Brand Identity &amp; Guidelines</li>
+                      <li class="custom-select-option" role="option" aria-selected="false" tabindex="-1" data-value="Social Media Creatives">Social Media Creatives</li>
+                      <li class="custom-select-option" role="option" aria-selected="false" tabindex="-1" data-value="Motion Graphics & Visuals">Motion Graphics &amp; Visuals</li>
+                      <li class="custom-select-option" role="option" aria-selected="false" tabindex="-1" data-value="Full-Time / Freelance Role">Full-Time / Freelance Role</li>
+                    </ul>
+                  </div>
+                </div>
+
+                <div class="field-group">
+                  <label for="hello-message">Message</label>
+                  <textarea id="hello-message" class="field-textarea" placeholder="Share a bit about your idea, goals, or timeline..." required></textarea>
+                </div>
+
+                <div class="form-footer">
+                  <div class="form-status" id="hello-status" role="status" aria-live="polite"></div>
+                  <button type="submit" class="submit-pill-btn">
+                    <span>Send Message</span>
+                    <span class="arrow-icon" aria-hidden="true">
+                      <svg width="24" height="12" viewBox="0 0 26 12" fill="none"><path d="M1 6H24.5M20 1.5L24.5 6L20 10.5" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </span>
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       RESUME OVERLAY MODAL
+       ====================================================================== -->
+  <div class="modal-backdrop" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="resume-modal">
+      <div class="resume-modal-header">
+        <div style="display: flex; align-items: center; gap: 14px;">
+          <h3 class="figma-heading" id="resume-modal-title" style="font-size: 17px;">Resume</h3>
+          <span class="figma-heading-line" style="width: 36px;" aria-hidden="true"></span>
+        </div>
+
+        <div class="resume-toolbar">
+          <button class="tool-btn is-active" type="button" data-resume-mode="document">Document</button>
+          <button class="tool-btn" type="button" data-resume-mode="structured">Structured</button>
+          <div id="resume-zoom-controls" style="display: inline-flex; align-items: center; gap: 6px;">
+            <button class="tool-btn" type="button" id="resume-zoom-out" aria-label="Zoom out">&minus;</button>
+            <button class="tool-btn" type="button" id="resume-zoom-reset">100%</button>
+            <button class="tool-btn" type="button" id="resume-zoom-in" aria-label="Zoom in">+</button>
+          </div>
+          <button class="tool-btn" type="button" id="resume-print-btn">Print</button>
+          <a href="assets/veera-resume.jpg" download="Veera_Resume.jpg" class="tool-btn">Download</a>
+          <button class="tool-btn tool-btn--close" type="button" id="resume-close-btn" aria-label="Close resume">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="resume-modal-body">
+        <div class="resume-image-wrap" id="resume-view-document">
+          <img src="assets/veera-resume.jpg" alt="Resume of Veeramaneeswarreddy Gadikota" class="resume-doc-img" id="resume-doc-img">
+        </div>
+
+        <div class="resume-structured" id="resume-view-structured" style="display: none;">
+          <div class="res-struct-head">
+            <div>
+              <div class="logo-wordmark" style="font-size: 34px; margin-bottom: 4px;">Veera<span class="logo-dot">.</span></div>
+              <div style="font-size: 14px; color: rgba(255,255,255,0.82);">Veeramaneeswarreddy Gadikota</div>
+              <div style="font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: var(--accent-orange); margin-top: 6px; text-transform: uppercase;">Creative Designer</div>
+            </div>
+            <div style="text-align: right; font-size: 12.5px; color: rgba(255,255,255,0.72); line-height: 1.8;">
+              <div>+91 8639449224</div>
+              <div>veeramaneeswarreddygadikota@gmail.com</div>
+              <div>linkedin.com/in/veeramaneeswarreddygadikota</div>
+            </div>
+          </div>
+
+          <div class="res-struct-grid">
+            <div>
+              <h4 class="res-struct-h4">About Me</h4>
+              <p style="font-size: 13px; line-height: 1.65; color: rgba(255,255,255,0.78); margin-bottom: 22px;">
+                Creative Designer with a graphic design foundation, crafting intuitive web interfaces and compelling digital experiences.
+              </p>
+
+              <h4 class="res-struct-h4">Skills</h4>
+              <ul style="padding-left: 16px; font-size: 13px; line-height: 1.9; color: rgba(255,255,255,0.78); margin-bottom: 22px;">
+                <li>Branding &amp; Identity</li>
+                <li>Social Media Creatives</li>
+                <li>Motion Graphics</li>
+                <li>Color Theory</li>
+                <li>Typography Theory</li>
+                <li>UI/UX &amp; Wireframing</li>
+              </ul>
+
+              <h4 class="res-struct-h4">Languages</h4>
+              <div style="font-size: 13px; color: rgba(255,255,255,0.78);">Telugu &middot; Hindi &middot; English</div>
+            </div>
+
+            <div>
+              <h4 class="res-struct-h4">Work Experience</h4>
+              <div style="margin-bottom: 16px;">
+                <div style="display: flex; justify-content: space-between; font-weight: 700; font-size: 13.5px;"><span>FreeLancer &mdash; ABC Creative Studio</span><span style="color: var(--accent-orange);">Present</span></div>
+                <div style="font-size: 12.5px; color: rgba(255,255,255,0.7); margin-top: 3px;">Designed brand identities and promotional materials for over 50+ clients.</div>
+              </div>
+              <div style="margin-bottom: 16px;">
+                <div style="display: flex; justify-content: space-between; font-weight: 700; font-size: 13.5px;"><span>AWS Student Builder Groups</span><span style="color: var(--accent-orange);">2026 &ndash; Present</span></div>
+                <div style="font-size: 11.5px; color: #9db4ff; margin-top: 2px;">Graphic Designer</div>
+                <div style="font-size: 12.5px; color: rgba(255,255,255,0.7); margin-top: 3px;">Event branding, hackathon banners, speaker creatives &amp; visual comms.</div>
+              </div>
+              <div style="margin-bottom: 22px;">
+                <div style="display: flex; justify-content: space-between; font-weight: 700; font-size: 13.5px;"><span>GDG On Campus KARE</span><span style="color: var(--accent-orange);">2025 &ndash; 2026</span></div>
+                <div style="font-size: 11.5px; color: #9db4ff; margin-top: 2px;">UI/UX Designer</div>
+                <div style="font-size: 12.5px; color: rgba(255,255,255,0.7); margin-top: 3px;">UI design, user flows, design systems &amp; interactive event portals.</div>
+              </div>
+
+              <h4 class="res-struct-h4">Education</h4>
+              <div style="font-weight: 700; font-size: 13.5px;">Bachelor of Technology (B.Tech)</div>
+              <div style="font-size: 12.5px; color: rgba(255,255,255,0.72); margin-top: 2px;">Kalasalingam Academy of Research and Education (2023 &ndash; 2027)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       SPOTLIGHT QUICK JUMP (Ctrl+K / Cmd+K)
+       ====================================================================== -->
+  <div class="spotlight-backdrop" id="spotlight-backdrop">
+    <div class="spotlight-modal" role="dialog" aria-modal="true" aria-label="Quick search">
+      <div class="spotlight-search-bar">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="color: var(--accent-orange); flex-shrink: 0;">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" class="spotlight-input" placeholder="Jump to Who's Here, Skills, Projects, Resume, Say Hello..." autocomplete="off" spellcheck="false">
+      </div>
+      <div class="spotlight-results"></div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/audio.js"></script>
+  <script src="js/portfolio.js"></script>
+  <script src="js/spotlight.js"></script>
+</body>
+</html>

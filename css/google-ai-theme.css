@@ -1,0 +1,135 @@
+/* ==========================================================================
+   Veera Portfolio — Brand Typography & Figma Design System Tokens
+   Borscha (Logo) + Aeonik Trial (Primary UI & Body)
+   ========================================================================== */
+
+/* --- Logo Font: Borscha (exclusively for "Veera." wordmark) --- */
+@font-face {
+  font-family: "Borscha";
+  src: url("../assets/fonts/Borscha-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Borscha";
+  src: url("../assets/fonts/Borscha-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Borscha";
+  src: url("../assets/fonts/Borscha-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- Primary UI Font: Aeonik Trial --- */
+@font-face {
+  font-family: "Aeonik Trial";
+  src: url("../assets/fonts/aeoniktrial-light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Aeonik Trial";
+  src: url("../assets/fonts/aeoniktrial-lightitalic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Aeonik Trial";
+  src: url("../assets/fonts/aeoniktrial-regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Aeonik Trial";
+  src: url("../assets/fonts/aeoniktrial-regularitalic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Aeonik Trial";
+  src: url("../assets/fonts/aeoniktrial-bold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Aeonik Trial";
+  src: url("../assets/fonts/aeoniktrial-bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Aeonik Trial";
+  src: url("../assets/fonts/aeoniktrial-bolditalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* --- Core Design Tokens (Derived from Figma Screens 1–5) --- */
+:root {
+  /* Fonts — crisp geometric fallback covers punctuation omitted by Aeonik Trial */
+  --font-logo: "Borscha", sans-serif;
+  --font-sans: "Aeonik Trial", "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  --font-mono: "SF Mono", "Fira Code", Menlo, Monaco, Consolas, monospace;
+
+  /* Background Canvas */
+  --bg-obsidian: #070a15;
+  --bg-navy:     #0c1020;
+  --bg-deep:     #090c18;
+
+  /* Brand Accents */
+  --accent-orange:    #f59e0b;
+  --accent-orange-hi: #fb923c;
+  --accent-blue:      #5b7cfa;
+  --accent-blue-line: rgba(105, 136, 255, 0.72);
+  --accent-green:     #34d399;
+
+  /* Frosted Glass Surfaces (Cool Slate Translucency matching Figma) */
+  --glass-bg:          rgba(130, 140, 168, 0.11);
+  --glass-bg-dock:     rgba(120, 130, 158, 0.12);
+  --glass-bg-pill:     rgba(128, 138, 166, 0.14);
+  --glass-bg-pill-hov: rgba(155, 166, 198, 0.22);
+  --glass-bg-modal:    rgba(18, 22, 36, 0.78);
+  --glass-border:      rgba(255, 255, 255, 0.16);
+  --glass-border-hi:   rgba(255, 255, 255, 0.30);
+  --glass-inner-glow:  inset 0 1px 0 rgba(255, 255, 255, 0.14), inset 0 -1px 0 rgba(255, 255, 255, 0.04);
+  --glass-blur:        blur(28px) saturate(135%);
+  --glass-blur-heavy:  blur(36px) saturate(150%);
+  --glass-shadow:      0 28px 70px -20px rgba(0, 0, 0, 0.65), 0 0 0 0.5px rgba(255, 255, 255, 0.04);
+
+  /* Text Hierarchy */
+  --text-primary:   #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.76);
+  --text-muted:     rgba(255, 255, 255, 0.52);
+  --text-subtle:    rgba(255, 255, 255, 0.34);
+
+  /* Motion Curves */
+  --ease-cinema: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
+
+  /* Layout Metrics */
+  --header-height: 84px;
+  --radius-card:   18px;
+  --radius-dock:   18px;
+  --radius-modal:  20px;
+}
