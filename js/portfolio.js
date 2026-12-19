@@ -218,7 +218,7 @@
       color: '#61dafb',
       glow: 'rgba(97, 218, 251, 0.40)',
       desc: 'Interactive component-driven web applications built for clarity, responsiveness, and speed.',
-      where: 'StartupiQ & Modern Web Platforms',
+      where: 'Startup Copilot & Modern Web Platforms',
       vx: 32, vy: -24, delay: 0.06, pop: 'left', dur: 4.9
     },
     {
@@ -229,7 +229,7 @@
       color: '#818cf8',
       glow: 'rgba(129, 140, 248, 0.40)',
       desc: 'Integrating LLMs into real-world applications for idea discovery, search, and automated insights.',
-      where: 'Aap Ki Bhari & StartupiQ',
+      where: 'Aap Ki Bhari & Startup Copilot',
       vx: -36, vy: -5, delay: 0.12, pop: 'right', dur: 5.2
     },
     {
@@ -262,7 +262,7 @@
       color: '#3ecf8e',
       glow: 'rgba(62, 207, 142, 0.40)',
       desc: 'Relational database schemas, secure user authentication, and real-time data synchronization.',
-      where: 'Aap Ki Bhari & StartupiQ',
+      where: 'Aap Ki Bhari & Startup Copilot',
       vx: 33, vy: 11, delay: 0.14, pop: 'left', dur: 5.1
     },
     {
@@ -303,42 +303,15 @@
   const DEV_PROJECTS = [
     {
       id: 'aap-ki-bhari',
-      heading: 'Aap Ki Bhari',
+      heading: 'Aapki Bhari',
       role: 'AI / Full-Stack Developer',
       period: 'RAG · Supabase',
-      org: 'Generative AI Platform',
+      org: 'AI-Powered Events Platform',
       scope: 'AI / RAG Application',
-      imageBg: '#091526',
-      previewSvg: `
-        <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aap Ki Bhari RAG Platform Architecture Preview">
-          <defs>
-            <linearGradient id="akbBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#071324"/><stop offset="100%" stop-color="#0e223d"/></linearGradient>
-            <radialGradient id="akbGlow" cx="76%" cy="24%" r="60%"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.30"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
-          </defs>
-          <rect width="640" height="360" fill="url(#akbBg)"/><rect width="640" height="360" fill="url(#akbGlow)"/>
-          <rect x="44" y="42" width="552" height="276" rx="16" fill="rgba(255,255,255,0.035)" stroke="rgba(56,189,248,0.28)"/>
-          <rect x="74" y="72" width="160" height="12" rx="6" fill="#38bdf8" fill-opacity="0.9"/>
-          <text x="74" y="126" fill="#ffffff" font-family="sans-serif" font-weight="800" font-size="34">Aap Ki Bhari</text>
-          <text x="74" y="152" fill="rgba(125,211,252,0.78)" font-family="monospace" font-size="13">RAG · Supabase · Generative AI</text>
-          <!-- Search Bar -->
-          <rect x="74" y="178" width="492" height="44" rx="22" fill="rgba(7,16,32,0.8)" stroke="rgba(56,189,248,0.45)"/>
-          <circle cx="104" cy="200" r="8" fill="none" stroke="#38bdf8" stroke-width="2"/>
-          <line x1="110" y1="206" x2="116" y2="212" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
-          <rect x="130" y="196" width="210" height="8" rx="4" fill="rgba(255,255,255,0.34)"/>
-          <rect x="468" y="187" width="88" height="26" rx="13" fill="#38bdf8"/>
-          <text x="512" y="204" text-anchor="middle" fill="#06101c" font-family="sans-serif" font-weight="700" font-size="11">SEARCH</text>
-          <!-- Result Pipeline Nodes -->
-          <rect x="74" y="242" width="152" height="52" rx="10" fill="rgba(62,207,142,0.12)" stroke="rgba(62,207,142,0.38)"/>
-          <text x="92" y="264" fill="#6ee7b7" font-family="monospace" font-size="11">AUTH + REALTIME</text>
-          <text x="92" y="281" fill="rgba(255,255,255,0.6)" font-family="sans-serif" font-size="11">Supabase DB</text>
-          <rect x="244" y="242" width="152" height="52" rx="10" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.38)"/>
-          <text x="262" y="264" fill="#7dd3fc" font-family="monospace" font-size="11">RAG PIPELINE</text>
-          <text x="262" y="281" fill="rgba(255,255,255,0.6)" font-family="sans-serif" font-size="11">Smart Retrieval</text>
-          <rect x="414" y="242" width="152" height="52" rx="10" fill="rgba(129,140,248,0.12)" stroke="rgba(129,140,248,0.38)"/>
-          <text x="432" y="264" fill="#c4b5fd" font-family="monospace" font-size="11">RECOMMEND</text>
-          <text x="432" y="281" fill="rgba(255,255,255,0.6)" font-family="sans-serif" font-size="11">Personalized Match</text>
-        </svg>`,
-      desc: 'Built an AI-driven search and recommendation platform that matches users with personalized support resources using Retrieval-Augmented Generation, real-time data, and fast frontend rendering.',
+      image: 'assets/projects/aapki-bhari.jpg',
+      imageBg: '#0b4f6c',
+      alt: 'Aapki Bhari — AI-Powered Events Discovery Platform',
+      desc: 'Built an AI-driven event discovery and recommendation platform that matches users with hackathons, workshops, concerts, and networking opportunities using RAG, real-time data, and AI Mode search.',
       highlights: [
         'Engineered an AI-driven search & recommendation flow powered by RAG',
         'Implemented secure user authentication and real-time Supabase database updates',
@@ -347,38 +320,16 @@
       tags: ['RAG', 'Supabase', 'Generative AI', 'Auth']
     },
     {
-      id: 'startup-iq',
-      heading: 'StartupiQ',
+      id: 'startup-copilot',
+      heading: 'Startup Copilot',
       role: 'Full-Stack Developer',
       period: 'React.js · Supabase',
-      org: 'AI Market Research App',
+      org: 'AI Co-Founder Platform',
       scope: 'Full-Stack Web App (React + Supabase)',
-      imageBg: '#0c1124',
-      previewSvg: `
-        <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="StartupiQ AI Insights Dashboard Preview">
-          <defs>
-            <linearGradient id="siqBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b1022"/><stop offset="100%" stop-color="#141936"/></linearGradient>
-            <radialGradient id="siqGlow" cx="25%" cy="28%" r="60%"><stop offset="0%" stop-color="#818cf8" stop-opacity="0.32"/><stop offset="100%" stop-color="#818cf8" stop-opacity="0"/></radialGradient>
-          </defs>
-          <rect width="640" height="360" fill="url(#siqBg)"/><rect width="640" height="360" fill="url(#siqGlow)"/>
-          <rect x="44" y="42" width="552" height="276" rx="16" fill="rgba(255,255,255,0.035)" stroke="rgba(129,140,248,0.32)"/>
-          <text x="74" y="96" fill="#ffffff" font-family="sans-serif" font-weight="800" font-size="34">StartupiQ</text>
-          <text x="74" y="122" fill="rgba(165,180,252,0.85)" font-family="monospace" font-size="13">React.js · Supabase · Generative AI</text>
-          <!-- Signal Chart Card -->
-          <rect x="74" y="148" width="290" height="142" rx="12" fill="rgba(10,14,28,0.7)" stroke="rgba(255,255,255,0.12)"/>
-          <text x="96" y="176" fill="rgba(255,255,255,0.6)" font-family="monospace" font-size="11">MARKET SIGNALS</text>
-          <path d="M96 260 L142 238 L188 248 L234 210 L282 222 L338 182" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="234" cy="210" r="4.5" fill="#818cf8"/>
-          <circle cx="338" cy="182" r="5" fill="#38bdf8"/>
-          <!-- Evaluation Cards -->
-          <rect x="386" y="148" width="180" height="64" rx="12" fill="rgba(62,207,142,0.12)" stroke="rgba(62,207,142,0.36)"/>
-          <text x="408" y="174" fill="#6ee7b7" font-family="monospace" font-size="11">IDEA DISCOVERY</text>
-          <text x="408" y="196" fill="#fff" font-family="sans-serif" font-weight="700" font-size="16">AI Evaluation</text>
-          <rect x="386" y="226" width="180" height="64" rx="12" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.36)"/>
-          <text x="408" y="252" fill="#7dd3fc" font-family="monospace" font-size="11">AUTOMATED</text>
-          <text x="408" y="274" fill="#fff" font-family="sans-serif" font-weight="700" font-size="16">Market Insights</text>
-        </svg>`,
-      desc: 'Developed a web application that leverages Generative AI to provide startup idea discovery and automated market insights, turning complex AI evaluation data into clean, actionable interfaces.',
+      image: 'assets/projects/startup-copilot.jpg',
+      imageBg: '#090c1a',
+      alt: 'Startup Copilot — The AI Copilot to Build and Scale Your Startup',
+      desc: 'Developed an AI-powered co-founder web app for startup idea discovery, automated market insights, pitch deck generation, and financial forecasting — turning complex AI evaluations into clean workspace views.',
       highlights: [
         'Built responsive AI idea discovery and market research workflows in React.js',
         'Designed integrated Supabase database schemas and recommendation logic',
@@ -422,24 +373,9 @@
       period: '2025 – 2026',
       org: 'GDG KARE · Google DevFest',
       scope: 'Developer Community',
-      imageBg: '#0a1426',
-      previewSvg: `
-        <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GDG On Campus KARE and Google DevFest Community Preview">
-          <defs>
-            <linearGradient id="gdgdBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#091224"/><stop offset="100%" stop-color="#111d36"/></linearGradient>
-          </defs>
-          <rect width="640" height="360" fill="url(#gdgdBg)"/>
-          <rect x="64" y="64" width="244" height="232" rx="16" fill="rgba(56,189,248,0.08)" stroke="rgba(56,189,248,0.32)"/>
-          <text x="92" y="122" fill="#38bdf8" font-family="monospace" font-size="12" letter-spacing="2">2025 – 2026</text>
-          <text x="92" y="164" fill="#fff" font-family="sans-serif" font-weight="800" font-size="26">GDG KARE</text>
-          <text x="92" y="194" fill="rgba(255,255,255,0.68)" font-family="sans-serif" font-size="13">UI/UX for technical events</text>
-          <text x="92" y="214" fill="rgba(255,255,255,0.68)" font-family="sans-serif" font-size="13">&amp; digital platforms</text>
-          <rect x="332" y="64" width="244" height="232" rx="16" fill="rgba(62,207,142,0.08)" stroke="rgba(62,207,142,0.32)"/>
-          <text x="360" y="122" fill="#6ee7b7" font-family="monospace" font-size="12" letter-spacing="2">VOLUNTEER</text>
-          <text x="360" y="164" fill="#fff" font-family="sans-serif" font-weight="800" font-size="26">DevFest</text>
-          <text x="360" y="194" fill="rgba(255,255,255,0.68)" font-family="sans-serif" font-size="13">Event coordination &amp;</text>
-          <text x="360" y="214" fill="rgba(255,255,255,0.68)" font-family="sans-serif" font-size="13">technical session support</text>
-        </svg>`,
+      image: 'assets/projects/gdg-devfest-team.png',
+      imageBg: '#f6f5f2',
+      alt: 'Google DevFest Madurai 10th Anniversary Team Stage Photo',
       desc: 'Active contributor in the developer community — bridging UI/UX design for technical platforms at GDG On Campus KARE and supporting live sessions and participants at Google DevFest.',
       highlights: [
         'UI/UX Designer at GDG On Campus KARE (2025–2026) for digital platforms & events',
@@ -1380,7 +1316,7 @@
             <div style="font-size: 12px; color: rgba(255,255,255,0.72); margin-top: 3px; line-height: 1.55;">AI-driven search &amp; recommendation platform with secure auth, real-time database updates, and optimized frontend performance.</div>
           </div>
           <div style="margin-bottom: 18px;">
-            <div style="font-weight: 700; font-size: 13.5px;">StartupiQ <span style="color:#7dd3fc;font-weight:400;font-size:11.5px;">| React.js, Supabase, GenAI</span></div>
+            <div style="font-weight: 700; font-size: 13.5px;">Startup Copilot <span style="color:#7dd3fc;font-weight:400;font-size:11.5px;">| React.js, Supabase, GenAI</span></div>
             <div style="font-size: 12px; color: rgba(255,255,255,0.72); margin-top: 3px; line-height: 1.55;">AI web app for startup idea discovery, automated market insights, integrated database schemas, and clear evaluation UIs.</div>
           </div>
           <h4 class="res-struct-h4" style="color:#38bdf8;">Education</h4>
