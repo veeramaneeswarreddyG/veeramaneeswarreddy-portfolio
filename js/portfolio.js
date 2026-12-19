@@ -196,6 +196,270 @@
   ];
 
   /* ------------------------------------------------------------------------
+     DEVELOPER MODE DATA (Grounded strictly in Veera's Developer Resume PDF)
+     ------------------------------------------------------------------------ */
+  const DEV_SKILL_CAPSULES = [
+    {
+      id: 'python',
+      label: 'Python',
+      year: 'Core',
+      category: 'Language',
+      color: '#38bdf8',
+      glow: 'rgba(56, 189, 248, 0.40)',
+      desc: 'Backend scripting, AI pipelines, data workflows, and research automation systems.',
+      where: 'AI Apps & Automation Systems · B.Tech CSE',
+      vx: -33, vy: -22, delay: 0.00, pop: 'right', dur: 4.5
+    },
+    {
+      id: 'react',
+      label: 'React.js',
+      year: 'Frontend',
+      category: 'Web Dev',
+      color: '#61dafb',
+      glow: 'rgba(97, 218, 251, 0.40)',
+      desc: 'Interactive component-driven web applications built for clarity, responsiveness, and speed.',
+      where: 'StartupiQ & Modern Web Platforms',
+      vx: 32, vy: -24, delay: 0.06, pop: 'left', dur: 4.9
+    },
+    {
+      id: 'genai',
+      label: 'Generative AI',
+      year: 'AI / LLM',
+      category: 'AI Engineering',
+      color: '#818cf8',
+      glow: 'rgba(129, 140, 248, 0.40)',
+      desc: 'Integrating LLMs into real-world applications for idea discovery, search, and automated insights.',
+      where: 'Aap Ki Bhari & StartupiQ',
+      vx: -36, vy: -5, delay: 0.12, pop: 'right', dur: 5.2
+    },
+    {
+      id: 'rag',
+      label: 'RAG Systems',
+      year: 'AI / LLM',
+      category: 'Retrieval',
+      color: '#34d399',
+      glow: 'rgba(52, 211, 153, 0.40)',
+      desc: 'Retrieval-Augmented Generation pipelines powering personalized search and grounded recommendations.',
+      where: 'Aap Ki Bhari (RAG · Supabase · GenAI)',
+      vx: 36, vy: -6, delay: 0.09, pop: 'left', dur: 4.7
+    },
+    {
+      id: 'prompting',
+      label: 'Prompt Engineering',
+      year: 'AI / LLM',
+      category: 'LLMs',
+      color: '#a78bfa',
+      glow: 'rgba(167, 139, 250, 0.40)',
+      desc: 'Designing structured prompts, evaluation criteria, and reliable multi-step AI workflows.',
+      where: 'AI-Powered Apps & Research Automation',
+      vx: -32, vy: 12, delay: 0.16, pop: 'right', dur: 4.4
+    },
+    {
+      id: 'sql-supabase',
+      label: 'SQL & Supabase',
+      year: 'Database',
+      category: 'Backend',
+      color: '#3ecf8e',
+      glow: 'rgba(62, 207, 142, 0.40)',
+      desc: 'Relational database schemas, secure user authentication, and real-time data synchronization.',
+      where: 'Aap Ki Bhari & StartupiQ',
+      vx: 33, vy: 11, delay: 0.14, pop: 'left', dur: 5.1
+    },
+    {
+      id: 'html-css',
+      label: 'HTML & CSS',
+      year: 'Web',
+      category: 'Frontend',
+      color: '#60a5fa',
+      glow: 'rgba(96, 165, 250, 0.40)',
+      desc: 'Semantic structure, GPU-smooth animations, glassmorphism, and responsive layout engineering.',
+      where: 'Portfolio & Full-Stack Web Apps',
+      vx: -28, vy: 28, delay: 0.20, pop: 'right', dur: 4.8
+    },
+    {
+      id: 'system-design',
+      label: 'System Design',
+      year: 'Concepts',
+      category: 'Architecture',
+      color: '#f472b6',
+      glow: 'rgba(244, 114, 182, 0.38)',
+      desc: 'Translating user problems into clean data flows, scalable architectures, and intuitive UI/UX.',
+      where: 'Full-Stack Products & MLSC Hackathon',
+      vx: 29, vy: 27, delay: 0.18, pop: 'left', dur: 4.6
+    },
+    {
+      id: 'git-github',
+      label: 'Git & GitHub',
+      year: 'Tools',
+      category: 'Workflow',
+      color: '#fb923c',
+      glow: 'rgba(251, 146, 60, 0.38)',
+      desc: 'Version control, branch collaboration, automated Vercel CI/CD deployments, and clean history.',
+      where: 'All Engineering & Team Projects',
+      vx: -23, vy: -33, delay: 0.22, pop: 'bottom', dur: 5.3
+    }
+  ];
+
+  const DEV_PROJECTS = [
+    {
+      id: 'aap-ki-bhari',
+      heading: 'Aap Ki Bhari',
+      role: 'AI / Full-Stack Developer',
+      period: 'RAG · Supabase',
+      org: 'Generative AI Platform',
+      scope: 'AI / RAG Application',
+      imageBg: '#091526',
+      previewSvg: `
+        <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aap Ki Bhari RAG Platform Architecture Preview">
+          <defs>
+            <linearGradient id="akbBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#071324"/><stop offset="100%" stop-color="#0e223d"/></linearGradient>
+            <radialGradient id="akbGlow" cx="76%" cy="24%" r="60%"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.30"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="640" height="360" fill="url(#akbBg)"/><rect width="640" height="360" fill="url(#akbGlow)"/>
+          <rect x="44" y="42" width="552" height="276" rx="16" fill="rgba(255,255,255,0.035)" stroke="rgba(56,189,248,0.28)"/>
+          <rect x="74" y="72" width="160" height="12" rx="6" fill="#38bdf8" fill-opacity="0.9"/>
+          <text x="74" y="126" fill="#ffffff" font-family="sans-serif" font-weight="800" font-size="34">Aap Ki Bhari</text>
+          <text x="74" y="152" fill="rgba(125,211,252,0.78)" font-family="monospace" font-size="13">RAG · Supabase · Generative AI</text>
+          <!-- Search Bar -->
+          <rect x="74" y="178" width="492" height="44" rx="22" fill="rgba(7,16,32,0.8)" stroke="rgba(56,189,248,0.45)"/>
+          <circle cx="104" cy="200" r="8" fill="none" stroke="#38bdf8" stroke-width="2"/>
+          <line x1="110" y1="206" x2="116" y2="212" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+          <rect x="130" y="196" width="210" height="8" rx="4" fill="rgba(255,255,255,0.34)"/>
+          <rect x="468" y="187" width="88" height="26" rx="13" fill="#38bdf8"/>
+          <text x="512" y="204" text-anchor="middle" fill="#06101c" font-family="sans-serif" font-weight="700" font-size="11">SEARCH</text>
+          <!-- Result Pipeline Nodes -->
+          <rect x="74" y="242" width="152" height="52" rx="10" fill="rgba(62,207,142,0.12)" stroke="rgba(62,207,142,0.38)"/>
+          <text x="92" y="264" fill="#6ee7b7" font-family="monospace" font-size="11">AUTH + REALTIME</text>
+          <text x="92" y="281" fill="rgba(255,255,255,0.6)" font-family="sans-serif" font-size="11">Supabase DB</text>
+          <rect x="244" y="242" width="152" height="52" rx="10" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.38)"/>
+          <text x="262" y="264" fill="#7dd3fc" font-family="monospace" font-size="11">RAG PIPELINE</text>
+          <text x="262" y="281" fill="rgba(255,255,255,0.6)" font-family="sans-serif" font-size="11">Smart Retrieval</text>
+          <rect x="414" y="242" width="152" height="52" rx="10" fill="rgba(129,140,248,0.12)" stroke="rgba(129,140,248,0.38)"/>
+          <text x="432" y="264" fill="#c4b5fd" font-family="monospace" font-size="11">RECOMMEND</text>
+          <text x="432" y="281" fill="rgba(255,255,255,0.6)" font-family="sans-serif" font-size="11">Personalized Match</text>
+        </svg>`,
+      desc: 'Built an AI-driven search and recommendation platform that matches users with personalized support resources using Retrieval-Augmented Generation, real-time data, and fast frontend rendering.',
+      highlights: [
+        'Engineered an AI-driven search & recommendation flow powered by RAG',
+        'Implemented secure user authentication and real-time Supabase database updates',
+        'Optimized frontend performance for seamless accessibility and engagement'
+      ],
+      tags: ['RAG', 'Supabase', 'Generative AI', 'Auth']
+    },
+    {
+      id: 'startup-iq',
+      heading: 'StartupiQ',
+      role: 'Full-Stack Developer',
+      period: 'React.js · Supabase',
+      org: 'AI Market Research App',
+      scope: 'Full-Stack Web App (React + Supabase)',
+      imageBg: '#0c1124',
+      previewSvg: `
+        <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="StartupiQ AI Insights Dashboard Preview">
+          <defs>
+            <linearGradient id="siqBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b1022"/><stop offset="100%" stop-color="#141936"/></linearGradient>
+            <radialGradient id="siqGlow" cx="25%" cy="28%" r="60%"><stop offset="0%" stop-color="#818cf8" stop-opacity="0.32"/><stop offset="100%" stop-color="#818cf8" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="640" height="360" fill="url(#siqBg)"/><rect width="640" height="360" fill="url(#siqGlow)"/>
+          <rect x="44" y="42" width="552" height="276" rx="16" fill="rgba(255,255,255,0.035)" stroke="rgba(129,140,248,0.32)"/>
+          <text x="74" y="96" fill="#ffffff" font-family="sans-serif" font-weight="800" font-size="34">StartupiQ</text>
+          <text x="74" y="122" fill="rgba(165,180,252,0.85)" font-family="monospace" font-size="13">React.js · Supabase · Generative AI</text>
+          <!-- Signal Chart Card -->
+          <rect x="74" y="148" width="290" height="142" rx="12" fill="rgba(10,14,28,0.7)" stroke="rgba(255,255,255,0.12)"/>
+          <text x="96" y="176" fill="rgba(255,255,255,0.6)" font-family="monospace" font-size="11">MARKET SIGNALS</text>
+          <path d="M96 260 L142 238 L188 248 L234 210 L282 222 L338 182" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="234" cy="210" r="4.5" fill="#818cf8"/>
+          <circle cx="338" cy="182" r="5" fill="#38bdf8"/>
+          <!-- Evaluation Cards -->
+          <rect x="386" y="148" width="180" height="64" rx="12" fill="rgba(62,207,142,0.12)" stroke="rgba(62,207,142,0.36)"/>
+          <text x="408" y="174" fill="#6ee7b7" font-family="monospace" font-size="11">IDEA DISCOVERY</text>
+          <text x="408" y="196" fill="#fff" font-family="sans-serif" font-weight="700" font-size="16">AI Evaluation</text>
+          <rect x="386" y="226" width="180" height="64" rx="12" fill="rgba(56,189,248,0.12)" stroke="rgba(56,189,248,0.36)"/>
+          <text x="408" y="252" fill="#7dd3fc" font-family="monospace" font-size="11">AUTOMATED</text>
+          <text x="408" y="274" fill="#fff" font-family="sans-serif" font-weight="700" font-size="16">Market Insights</text>
+        </svg>`,
+      desc: 'Developed a web application that leverages Generative AI to provide startup idea discovery and automated market insights, turning complex AI evaluation data into clean, actionable interfaces.',
+      highlights: [
+        'Built responsive AI idea discovery and market research workflows in React.js',
+        'Designed integrated Supabase database schemas and recommendation logic',
+        'Crafted intuitive UI views to present complex AI-generated evaluations clearly'
+      ],
+      tags: ['React.js', 'Supabase', 'Generative AI', 'SQL']
+    },
+    {
+      id: 'mlsc-hackathon',
+      heading: 'MLSC Hackathon',
+      role: 'Top 5 Finalist',
+      period: 'Hackathon',
+      org: 'Team Engineering Build',
+      scope: 'Data-Driven Solution',
+      imageBg: '#091926',
+      previewSvg: `
+        <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MLSC Hackathon Top 5 Achievement Preview">
+          <defs>
+            <linearGradient id="mlscBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#071522"/><stop offset="100%" stop-color="#0f2538"/></linearGradient>
+            <radialGradient id="mlscGlow" cx="50%" cy="46%" r="55%"><stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/><stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+          </defs>
+          <rect width="640" height="360" fill="url(#mlscBg)"/><rect width="640" height="360" fill="url(#mlscGlow)"/>
+          <circle cx="320" cy="158" r="88" fill="rgba(56,189,248,0.08)" stroke="rgba(56,189,248,0.38)" stroke-width="1.5"/>
+          <text x="320" y="148" text-anchor="middle" fill="#38bdf8" font-family="monospace" font-size="14" letter-spacing="4">ACHIEVEMENT</text>
+          <text x="320" y="190" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-weight="800" font-size="48">TOP 5</text>
+          <text x="320" y="286" text-anchor="middle" fill="#e2e8f0" font-family="sans-serif" font-weight="700" font-size="22" letter-spacing="1.2">MLSC Hackathon</text>
+          <text x="320" y="312" text-anchor="middle" fill="rgba(125,211,252,0.75)" font-family="monospace" font-size="12">DATA-DRIVEN TECHNOLOGY SOLUTION</text>
+        </svg>`,
+      desc: 'Secured a Top 5 position at the MLSC Hackathon, collaborating closely with a team under strict time constraints to architect, build, and pitch an innovative data-driven technology solution.',
+      highlights: [
+        'Placed Top 5 overall competing in a fast-paced team hackathon environment',
+        'Combined rapid prototyping, system design, and clean frontend execution',
+        'Delivered a working data-driven solution under tight time constraints'
+      ],
+      tags: ['Top 5', 'Hackathon', 'Teamwork', 'System Design']
+    },
+    {
+      id: 'devfest-gdg-dev',
+      heading: 'GDG & DevFest',
+      role: 'Designer & Volunteer',
+      period: '2025 – 2026',
+      org: 'GDG KARE · Google DevFest',
+      scope: 'Developer Community',
+      imageBg: '#0a1426',
+      previewSvg: `
+        <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GDG On Campus KARE and Google DevFest Community Preview">
+          <defs>
+            <linearGradient id="gdgdBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#091224"/><stop offset="100%" stop-color="#111d36"/></linearGradient>
+          </defs>
+          <rect width="640" height="360" fill="url(#gdgdBg)"/>
+          <rect x="64" y="64" width="244" height="232" rx="16" fill="rgba(56,189,248,0.08)" stroke="rgba(56,189,248,0.32)"/>
+          <text x="92" y="122" fill="#38bdf8" font-family="monospace" font-size="12" letter-spacing="2">2025 – 2026</text>
+          <text x="92" y="164" fill="#fff" font-family="sans-serif" font-weight="800" font-size="26">GDG KARE</text>
+          <text x="92" y="194" fill="rgba(255,255,255,0.68)" font-family="sans-serif" font-size="13">UI/UX for technical events</text>
+          <text x="92" y="214" fill="rgba(255,255,255,0.68)" font-family="sans-serif" font-size="13">&amp; digital platforms</text>
+          <rect x="332" y="64" width="244" height="232" rx="16" fill="rgba(62,207,142,0.08)" stroke="rgba(62,207,142,0.32)"/>
+          <text x="360" y="122" fill="#6ee7b7" font-family="monospace" font-size="12" letter-spacing="2">VOLUNTEER</text>
+          <text x="360" y="164" fill="#fff" font-family="sans-serif" font-weight="800" font-size="26">DevFest</text>
+          <text x="360" y="194" fill="rgba(255,255,255,0.68)" font-family="sans-serif" font-size="13">Event coordination &amp;</text>
+          <text x="360" y="214" fill="rgba(255,255,255,0.68)" font-family="sans-serif" font-size="13">technical session support</text>
+        </svg>`,
+      desc: 'Active contributor in the developer community — bridging UI/UX design for technical platforms at GDG On Campus KARE and supporting live sessions and participants at Google DevFest.',
+      highlights: [
+        'UI/UX Designer at GDG On Campus KARE (2025–2026) for digital platforms & events',
+        'Volunteered at Google DevFest supporting coordination & technical sessions',
+        'Connected design craft with full-stack engineering and community leadership'
+      ],
+      tags: ['GDG KARE', 'Google DevFest', 'UI/UX', 'Community']
+    }
+  ];
+
+  let activeMode = 'designer';
+  try {
+    const savedMode = localStorage.getItem('veera_portfolio_mode');
+    if (savedMode === 'developer' || savedMode === 'designer') activeMode = savedMode;
+  } catch (_) {}
+
+  const getSkillsList = () => activeMode === 'developer' ? DEV_SKILL_CAPSULES : SKILL_CAPSULES;
+  const getProjectsList = () => activeMode === 'developer' ? DEV_PROJECTS : PROJECTS;
+
+  /* ------------------------------------------------------------------------
      DOM References
      ------------------------------------------------------------------------ */
   const stage = document.getElementById('portfolio-stage');
@@ -339,10 +603,12 @@
   function buildSkillCapsules() {
     const host = document.getElementById('skills-orbit-stage');
     if (!host) return;
+    host.innerHTML = '';
+    capsuleNodes = [];
 
     const isMobile = () => window.innerWidth <= 820;
 
-    SKILL_CAPSULES.forEach((skill, i) => {
+    getSkillsList().forEach((skill, i) => {
       const wrap = document.createElement('div');
       wrap.className = 'skill-capsule-wrap';
       wrap.setAttribute('data-pop', skill.pop);
@@ -621,10 +887,11 @@
     document.getElementById('header-search-btn')?.addEventListener('click', openSearch);
     document.getElementById('dock-search-btn')?.addEventListener('click', openSearch);
 
-    // Authentic macOS Dock Gaussian magnification & bounce on software icons
-    const dockTray = document.getElementById('macos-dock-tray');
-    const appBtns = Array.from(document.querySelectorAll('.mac-app-btn'));
-    if (dockTray && appBtns.length) {
+    // Authentic macOS Dock Gaussian magnification & bounce on BOTH Designer & Developer trays
+    const wireDockTray = (trayId) => {
+      const dockTray = document.getElementById(trayId);
+      if (!dockTray) return;
+      const appBtns = Array.from(dockTray.querySelectorAll('.mac-app-btn'));
       dockTray.addEventListener('mousemove', (e) => {
         const s = stageScale || 1;
         const mouseX = e.clientX;
@@ -654,7 +921,9 @@
           setTimeout(() => btn.classList.remove('is-bouncing'), 580);
         });
       });
-    }
+    };
+    wireDockTray('macos-dock-tray');
+    wireDockTray('macos-dock-tray-dev');
 
     window.addEventListener('scroll', updateTargetFromScroll, { passive: true });
     const handleResize = () => {
@@ -691,9 +960,9 @@
           goToScreen(SCREEN_ORDER[activeBeat - 1]);
         }
       } else if (activeBeat === 4 && e.key === 'ArrowRight') {
-        selectProject((currentProjectIdx + 1) % PROJECTS.length);
+        selectProject((currentProjectIdx + 1) % getProjectsList().length);
       } else if (activeBeat === 4 && e.key === 'ArrowLeft') {
-        selectProject((currentProjectIdx - 1 + PROJECTS.length) % PROJECTS.length);
+        selectProject((currentProjectIdx - 1 + getProjectsList().length) % getProjectsList().length);
       }
     });
   }
@@ -723,8 +992,9 @@
      Projects Switcher
      ------------------------------------------------------------------------ */
   function selectProject(index) {
-    currentProjectIdx = (index + PROJECTS.length) % PROJECTS.length;
-    const p = PROJECTS[currentProjectIdx];
+    const list = getProjectsList();
+    currentProjectIdx = (index + list.length) % list.length;
+    const p = list[currentProjectIdx];
     const headingEl = document.getElementById('project-heading-text');
     const slot = document.getElementById('project-content-slot');
     const pills = document.querySelectorAll('.project-idx-btn');
@@ -733,10 +1003,13 @@
     pills.forEach((pill, i) => pill.classList.toggle('is-active', i === currentProjectIdx));
 
     if (slot) {
+      const mediaHtml = p.image
+        ? `<img src="${p.image}" alt="${p.alt}" class="project-preview-img" loading="eager">`
+        : p.previewSvg;
       slot.innerHTML = `
         <div class="project-body">
           <div class="project-preview" style="background: ${p.imageBg || '#0d1224'};">
-            <img src="${p.image}" alt="${p.alt}" class="project-preview-img" loading="eager">
+            ${mediaHtml}
           </div>
           <div class="project-meta-line">
             <span>${p.role}</span>
@@ -891,7 +1164,7 @@
         const val = opt.getAttribute('data-value') || '';
         if (hiddenInput) hiddenInput.value = val;
         if (valueEl) valueEl.textContent = val;
-        options.forEach(o => {
+        scopeSelect.querySelectorAll('.custom-select-option').forEach(o => {
           const sel = o === opt;
           o.classList.toggle('is-selected', sel);
           o.setAttribute('aria-selected', String(sel));
@@ -899,6 +1172,7 @@
         setOpen(false);
         playClick();
       };
+      scopeChooseFn = chooseOption;
 
       trigger?.addEventListener('click', (e) => {
         e.stopPropagation();
@@ -934,7 +1208,7 @@
         if (e.key === 'ArrowDown' || e.key === 'Enter' || e.key === ' ') {
           e.preventDefault();
           setOpen(true);
-          const sel = scopeSelect.querySelector('.custom-select-option.is-selected') || options[0];
+          const sel = scopeSelect.querySelector('.custom-select-option.is-selected') || scopeSelect.querySelector('.custom-select-option');
           setTimeout(() => sel?.focus(), 20);
         } else if (e.key === 'Escape') {
           setOpen(false);
@@ -968,15 +1242,328 @@
   }
 
   /* ------------------------------------------------------------------------
+     Dual-Mode Switcher (Designer ⇄ Developer)
+     ------------------------------------------------------------------------ */
+  let designerSnapshots = null;
+  let scopeChooseFn = null;
+
+  const DEV_COPY = {
+    title: 'Veera. — Full-Stack & AI Developer',
+    heroRole: '// Full-Stack & AI Developer',
+    heroTagline: 'Building AI-Powered Apps, Research Automation<br>&amp; Scalable Web Platforms.',
+    dockCaption: 'I Build With',
+    contactIntro: 'Looking to build an AI-powered app, RAG workflow, or full-stack web product? Drop a note and let&rsquo;s engineer something impactful.',
+    scopeOptions: [
+      'AI / RAG Application',
+      'Full-Stack Web App (React + Supabase)',
+      'Research Automation System',
+      'UI/UX & Product Design',
+      'Full-Time / Internship Role'
+    ],
+    expTabLabel: 'Highlights',
+    storyHtml: `
+      <p class="bio-lead">
+        I&rsquo;m <strong>Veeramaneeswarreddy Gadikota</strong> &mdash; a Computer Science student and aspiring <strong>Full-Stack &amp; AI Developer</strong> passionate about software engineering, generative AI, and product development.
+      </p>
+      <blockquote class="bio-quote">
+        &ldquo;Skilled in building AI-powered applications, research automation systems, and scalable web platforms with a designer&rsquo;s eye for clarity.&rdquo;
+      </blockquote>
+      <div class="stat-strip">
+        <div class="stat-tile">
+          <div class="stat-value">Top 5</div>
+          <div class="stat-label">MLSC Hackathon</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-value">100%</div>
+          <div class="stat-label">Class X SSC</div>
+        </div>
+        <div class="stat-tile">
+          <div class="stat-value">&rsquo;27</div>
+          <div class="stat-label">CSE B.Tech</div>
+        </div>
+      </div>
+      <div class="chip-cloud">
+        <span class="meta-chip">Python</span>
+        <span class="meta-chip">React.js</span>
+        <span class="meta-chip">Generative AI</span>
+        <span class="meta-chip">RAG</span>
+        <span class="meta-chip">SQL &amp; Supabase</span>
+        <span class="meta-chip">System Design</span>
+      </div>
+    `,
+    expHtml: `
+      <div class="editorial-timeline">
+        <div class="tl-item">
+          <div class="tl-top">
+            <span class="tl-role">Top 5 &mdash; MLSC Hackathon</span>
+            <span class="tl-period">Achievement</span>
+          </div>
+          <div class="tl-company">Data-Driven Team Build</div>
+          <p class="tl-desc">Secured a Top 5 position collaborating with a team to develop innovative data-driven technology solutions under strict time constraints.</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-top">
+            <span class="tl-role">UI/UX Designer</span>
+            <span class="tl-period">2025 &ndash; 2026</span>
+          </div>
+          <div class="tl-company">GDG On Campus KARE</div>
+          <p class="tl-desc">Designed user interfaces and improved user experience for technical events, digital platforms, and developer community initiatives.</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-top">
+            <span class="tl-role">Event Volunteer</span>
+            <span class="tl-period">Community</span>
+          </div>
+          <div class="tl-company">Google DevFest</div>
+          <p class="tl-desc">Assisted in event coordination, participant management, and technical session support to ensure a successful developer community event.</p>
+        </div>
+      </div>
+    `,
+    eduHtml: `
+      <div class="edu-stack">
+        <div class="edu-card">
+          <div class="edu-years">2023 &ndash; 2027</div>
+          <div class="edu-degree">B.Tech in Computer Science &amp; Engineering</div>
+          <div class="edu-school" style="margin-bottom: 0;">Kalasalingam Academy of Research &amp; Education (KARE)</div>
+        </div>
+        <div class="edu-card">
+          <div class="edu-years">2021 &ndash; 2023</div>
+          <div class="edu-degree">Intermediate &mdash; MPC</div>
+          <div class="edu-school" style="margin-bottom: 4px;">Sri Chaitanya Junior College, Vijayawada &middot; BIEAP</div>
+          <span class="edu-score">86.0% (860 / 1000)</span>
+        </div>
+        <div class="edu-card">
+          <div class="edu-years">2020 &ndash; 2021</div>
+          <div class="edu-degree">Class X / SSC</div>
+          <div class="edu-school" style="margin-bottom: 4px;">Sri Chaitanya School, Kadapa &middot; BSEAP</div>
+          <span class="edu-score">100.0% (600 / 600)</span>
+        </div>
+      </div>
+    `,
+    structuredResumeHtml: `
+      <div class="res-struct-head">
+        <div>
+          <div class="logo-wordmark" style="font-size: 34px; margin-bottom: 4px;">Veera<span class="logo-dot" style="color:#38bdf8;">.</span></div>
+          <div style="font-size: 14px; color: rgba(255,255,255,0.82);">Veeramaneeswar Reddy Gadikota</div>
+          <div style="font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: #38bdf8; margin-top: 6px; text-transform: uppercase;">Full-Stack &amp; AI Developer</div>
+        </div>
+        <div style="text-align: right; font-size: 12.5px; color: rgba(255,255,255,0.72); line-height: 1.8;">
+          <div>+91 8639449224</div>
+          <div>veeramaneeswarreddygadikota@gmail.com</div>
+          <div>github.com/veeramaneeswarreddyG</div>
+          <div>linkedin.com/in/veeramaneeswarreddygadikota</div>
+        </div>
+      </div>
+      <div class="res-struct-grid">
+        <div>
+          <h4 class="res-struct-h4" style="color:#38bdf8;">Summary</h4>
+          <p style="font-size: 13px; line-height: 1.62; color: rgba(255,255,255,0.78); margin-bottom: 20px;">
+            Computer Science student and aspiring Full-Stack Developer passionate about AI, software engineering, and product development. Skilled in AI-powered apps, research automation, and scalable web platforms.
+          </p>
+          <h4 class="res-struct-h4" style="color:#38bdf8;">Technical Skills</h4>
+          <ul style="padding-left: 16px; font-size: 12.5px; line-height: 1.85; color: rgba(255,255,255,0.78); margin-bottom: 20px;">
+            <li><strong>Languages:</strong> Python, HTML, CSS, React.js</li>
+            <li><strong>AI &amp; LLM:</strong> Generative AI, Prompt Engineering, RAG</li>
+            <li><strong>Database:</strong> SQL, Supabase</li>
+            <li><strong>Concepts:</strong> System Design, UI/UX Design</li>
+            <li><strong>Tools:</strong> Git, GitHub, Figma</li>
+          </ul>
+          <h4 class="res-struct-h4" style="color:#38bdf8;">Achievements</h4>
+          <div style="font-size: 12.5px; color: rgba(255,255,255,0.78); line-height: 1.6;">
+            <strong>Top 5</strong> &mdash; MLSC Hackathon (Data-driven team solution under strict time constraints)
+          </div>
+        </div>
+        <div>
+          <h4 class="res-struct-h4" style="color:#38bdf8;">Projects</h4>
+          <div style="margin-bottom: 14px;">
+            <div style="font-weight: 700; font-size: 13.5px;">Aap Ki Bhari <span style="color:#7dd3fc;font-weight:400;font-size:11.5px;">| RAG, Supabase, GenAI</span></div>
+            <div style="font-size: 12px; color: rgba(255,255,255,0.72); margin-top: 3px; line-height: 1.55;">AI-driven search &amp; recommendation platform with secure auth, real-time database updates, and optimized frontend performance.</div>
+          </div>
+          <div style="margin-bottom: 18px;">
+            <div style="font-weight: 700; font-size: 13.5px;">StartupiQ <span style="color:#7dd3fc;font-weight:400;font-size:11.5px;">| React.js, Supabase, GenAI</span></div>
+            <div style="font-size: 12px; color: rgba(255,255,255,0.72); margin-top: 3px; line-height: 1.55;">AI web app for startup idea discovery, automated market insights, integrated database schemas, and clear evaluation UIs.</div>
+          </div>
+          <h4 class="res-struct-h4" style="color:#38bdf8;">Education</h4>
+          <div style="font-size: 12.5px; line-height: 1.65; color: rgba(255,255,255,0.78); margin-bottom: 16px;">
+            <div><strong>B.Tech CSE</strong> &mdash; KARE (2023 &ndash; 2027)</div>
+            <div><strong>Intermediate (MPC)</strong> &mdash; Sri Chaitanya, Vijayawada (86.0%)</div>
+            <div><strong>Class X / SSC</strong> &mdash; Sri Chaitanya, Kadapa (100.0%)</div>
+          </div>
+          <h4 class="res-struct-h4" style="color:#38bdf8;">Activities</h4>
+          <div style="font-size: 12px; color: rgba(255,255,255,0.72); line-height: 1.6;">
+            UI/UX Designer, GDG On Campus KARE (2025&ndash;2026) &middot; Volunteer, Google DevFest
+          </div>
+        </div>
+      </div>
+    `
+  };
+
+  function captureDesignerSnapshots() {
+    if (designerSnapshots) return;
+    const scopeMenu = document.querySelector('#project-scope-select .custom-select-menu');
+    designerSnapshots = {
+      title: document.title,
+      heroRole: document.getElementById('hero-role')?.innerHTML || '',
+      heroTagline: document.getElementById('hero-tagline')?.innerHTML || '',
+      dockCaption: document.getElementById('dock-caption')?.textContent || 'I Work With',
+      contactIntro: document.querySelector('.contact-intro')?.innerHTML || '',
+      expTabLabel: document.querySelector('[data-about-tab="experience"]')?.textContent || 'Experience',
+      storyHtml: document.getElementById('about-pane-story')?.innerHTML || '',
+      expHtml: document.getElementById('about-pane-experience')?.innerHTML || '',
+      eduHtml: document.getElementById('about-pane-education')?.innerHTML || '',
+      structuredResumeHtml: document.getElementById('resume-view-structured')?.innerHTML || '',
+      scopeOptions: Array.from(scopeMenu?.querySelectorAll('.custom-select-option') || []).map(el => el.getAttribute('data-value') || '')
+    };
+  }
+
+  function rebuildScopeOptions(labels) {
+    const scopeSelect = document.getElementById('project-scope-select');
+    const menu = scopeSelect?.querySelector('.custom-select-menu');
+    const hiddenInput = document.getElementById('hello-type');
+    const valueEl = scopeSelect?.querySelector('.custom-select-value');
+    if (!scopeSelect || !menu || !labels.length) return;
+
+    menu.innerHTML = labels.map((label, idx) => `
+      <li class="custom-select-option ${idx === 0 ? 'is-selected' : ''}" role="option" aria-selected="${idx === 0}" tabindex="-1" data-value="${label.replace(/"/g, '&quot;')}">${label}</li>
+    `).join('');
+
+    if (hiddenInput) hiddenInput.value = labels[0];
+    if (valueEl) valueEl.textContent = labels[0];
+
+    const opts = Array.from(menu.querySelectorAll('.custom-select-option'));
+    opts.forEach((opt, i) => {
+      opt.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (scopeChooseFn) scopeChooseFn(opt);
+      });
+      opt.addEventListener('keydown', (e) => {
+        const trigger = scopeSelect.querySelector('.custom-select-trigger');
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          if (scopeChooseFn) scopeChooseFn(opt);
+          trigger?.focus();
+        } else if (e.key === 'ArrowDown') {
+          e.preventDefault();
+          opts[(i + 1) % opts.length].focus();
+        } else if (e.key === 'ArrowUp') {
+          e.preventDefault();
+          opts[(i - 1 + opts.length) % opts.length].focus();
+        } else if (e.key === 'Escape') {
+          scopeSelect.classList.remove('is-open');
+          trigger?.setAttribute('aria-expanded', 'false');
+          trigger?.focus();
+        }
+      });
+    });
+  }
+
+  function pulseModeSwap(el) {
+    if (!el) return;
+    el.classList.remove('mode-swap-anim');
+    void el.offsetWidth;
+    el.classList.add('mode-swap-anim');
+  }
+
+  function applyMode(mode, { animate = true, silent = false } = {}) {
+    captureDesignerSnapshots();
+    activeMode = mode === 'developer' ? 'developer' : 'designer';
+    try { localStorage.setItem('veera_portfolio_mode', activeMode); } catch (_) {}
+
+    const isDev = activeMode === 'developer';
+    stage?.setAttribute('data-mode', activeMode);
+    document.body.setAttribute('data-mode', activeMode);
+    document.querySelectorAll('[data-set-mode]').forEach(btn => {
+      btn.setAttribute('aria-pressed', String(btn.getAttribute('data-set-mode') === activeMode));
+    });
+
+    const c = isDev ? DEV_COPY : designerSnapshots;
+    document.title = c.title;
+
+    const roleEl = document.getElementById('hero-role');
+    const tagEl = document.getElementById('hero-tagline');
+    const dockCap = document.getElementById('dock-caption');
+    const introEl = document.querySelector('.contact-intro');
+    const expTab = document.querySelector('[data-about-tab="experience"]');
+    const storyPane = document.getElementById('about-pane-story');
+    const expPane = document.getElementById('about-pane-experience');
+    const eduPane = document.getElementById('about-pane-education');
+    const structRes = document.getElementById('resume-view-structured');
+    const docRes = document.getElementById('resume-view-document');
+    const docTabBtn = document.querySelector('[data-resume-mode="document"]');
+    const structTabBtn = document.querySelector('[data-resume-mode="structured"]');
+    const zoomControls = document.getElementById('resume-zoom-controls');
+
+    if (roleEl) roleEl.innerHTML = c.heroRole;
+    if (tagEl) tagEl.innerHTML = c.heroTagline;
+    if (dockCap) dockCap.textContent = c.dockCaption;
+    if (introEl) introEl.innerHTML = c.contactIntro;
+    if (expTab) expTab.textContent = c.expTabLabel;
+    if (storyPane) storyPane.innerHTML = c.storyHtml;
+    if (expPane) expPane.innerHTML = c.expHtml;
+    if (eduPane) eduPane.innerHTML = c.eduHtml;
+    if (structRes) structRes.innerHTML = c.structuredResumeHtml;
+
+    // Resume modal defaults cleanly to Structured view in Developer Mode (since JPG is Designer resume)
+    const downloadLink = document.querySelector('#resume-modal a[download]');
+    if (isDev) {
+      if (docTabBtn) docTabBtn.style.display = 'none';
+      if (downloadLink) downloadLink.style.display = 'none';
+      docTabBtn?.classList.remove('is-active');
+      structTabBtn?.classList.add('is-active');
+      if (docRes) docRes.style.display = 'none';
+      if (structRes) structRes.style.display = 'block';
+      if (zoomControls) zoomControls.style.display = 'none';
+    } else {
+      if (docTabBtn) docTabBtn.style.display = '';
+      if (downloadLink) downloadLink.style.display = '';
+      docTabBtn?.classList.add('is-active');
+      structTabBtn?.classList.remove('is-active');
+      if (docRes) docRes.style.display = 'flex';
+      if (structRes) structRes.style.display = 'none';
+      if (zoomControls) zoomControls.style.display = 'inline-flex';
+    }
+
+    rebuildScopeOptions(c.scopeOptions);
+    buildSkillCapsules();
+    selectProject(0);
+    renderFrame(currentP);
+
+    if (animate) {
+      pulseModeSwap(document.getElementById('hero-right-block'));
+      // Pulse INNER tray only so #hero-dock keeps its translate3d(-50%, 0, 0) centering intact!
+      pulseModeSwap(document.getElementById(isDev ? 'macos-dock-tray-dev' : 'macos-dock-tray'));
+    }
+    if (!silent) playClick();
+  }
+
+  function initModeToggle() {
+    document.querySelectorAll('[data-set-mode]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-set-mode');
+        if (target && target !== activeMode) {
+          applyMode(target);
+        }
+      });
+    });
+  }
+
+  /* ------------------------------------------------------------------------
      Boot
      ------------------------------------------------------------------------ */
   function init() {
+    captureDesignerSnapshots();
+    stage?.setAttribute('data-mode', activeMode);
+    document.body.setAttribute('data-mode', activeMode);
     buildSkillCapsules();
     initNav();
+    initModeToggle();
     initAboutTabs();
     initProjects();
     initResumeModal();
     initContact();
+    if (activeMode === 'developer') {
+      applyMode('developer', { animate: false, silent: true });
+    }
     measureLogoMorph();
     if (document.fonts && document.fonts.ready) {
       document.fonts.ready.then(() => {

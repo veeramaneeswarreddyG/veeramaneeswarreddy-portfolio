@@ -253,10 +253,297 @@ a {
   align-items: baseline;
 }
 
+/* ==========================================================================
+   DUAL-MODE ACCENT THEME (Designer: Warm Amber | Developer: Electric Cyan)
+   ========================================================================== */
+.portfolio-stage[data-mode="designer"] {
+  --mode-accent:      #f59e0b;
+  --mode-accent-hi:   #fb923c;
+  --mode-accent-soft: rgba(245, 158, 11, 0.72);
+  --mode-accent-dim:  rgba(245, 158, 11, 0.22);
+  --mode-accent-line: rgba(105, 136, 255, 0.72);
+  --mode-glow:        rgba(245, 158, 11, 0.28);
+}
+
+.portfolio-stage[data-mode="developer"] {
+  --mode-accent:      #38bdf8;
+  --mode-accent-hi:   #7dd3fc;
+  --mode-accent-soft: rgba(56, 189, 248, 0.78);
+  --mode-accent-dim:  rgba(56, 189, 248, 0.20);
+  --mode-accent-line: rgba(56, 189, 248, 0.75);
+  --mode-glow:        rgba(56, 189, 248, 0.30);
+}
+
+/* Subtle engineering dot-grid texture that fades in smoothly in Developer Mode */
+.dev-grid-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0;
+  background-image: radial-gradient(rgba(56, 189, 248, 0.22) 1px, transparent 1px);
+  background-size: 28px 28px;
+  -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 45%, rgba(0,0,0,0.65) 0%, transparent 100%);
+          mask-image: radial-gradient(ellipse 75% 70% at 50% 45%, rgba(0,0,0,0.65) 0%, transparent 100%);
+  transition: opacity 0.55s var(--ease-cinema);
+}
+
+.portfolio-stage[data-mode="developer"] .dev-grid-layer {
+  opacity: 0.42;
+}
+
+.portfolio-stage[data-mode="developer"] .stage-aura {
+  background: radial-gradient(circle, rgba(14, 165, 233, 0.18) 0%, rgba(56, 189, 248, 0.05) 42%, transparent 72%);
+}
+
+.portfolio-stage[data-mode="developer"] .stage-watermark {
+  color: rgba(125, 211, 252, 0.38);
+}
+
+/* Unique Mode Switch — Liquid Sliding Lens Pill */
+.mode-switch {
+  position: relative;
+  display: inline-grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(12, 16, 30, 0.62);
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 12px 32px -12px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  user-select: none;
+}
+
+.mode-switch--hero {
+  position: absolute;
+  top: 22px;
+  left: 50%;
+  transform: translate3d(-50%, 0, 0);
+  z-index: 25;
+  height: 38px;
+  min-width: 248px;
+}
+
+.mode-switch--header {
+  height: 32px;
+  min-width: 174px;
+  padding: 3px;
+}
+
+.mode-switch-thumb {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  left: 4px;
+  width: calc(50% - 4px);
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.18);
+  border: 1px solid rgba(245, 158, 11, 0.48);
+  box-shadow: 0 0 18px rgba(245, 158, 11, 0.22);
+  transform: translate3d(0, 0, 0);
+  transition:
+    transform 0.42s var(--ease-spring),
+    background 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+  pointer-events: none;
+}
+
+.mode-switch--header .mode-switch-thumb {
+  top: 3px;
+  bottom: 3px;
+  left: 3px;
+  width: calc(50% - 3px);
+}
+
+.portfolio-stage[data-mode="developer"] .mode-switch-thumb {
+  transform: translate3d(100%, 0, 0);
+  background: rgba(56, 189, 248, 0.18);
+  border-color: rgba(56, 189, 248, 0.52);
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.24);
+}
+
+.mode-switch-btn {
+  position: relative;
+  z-index: 1;
+  background: none;
+  border: none;
+  padding: 0 16px;
+  height: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: var(--font-sans);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.52);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.25s ease;
+}
+
+.mode-switch--header .mode-switch-btn {
+  padding: 0 12px;
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+}
+
+.mode-switch-btn:hover {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.portfolio-stage[data-mode="designer"] .mode-switch-btn[data-set-mode="designer"],
+.portfolio-stage[data-mode="developer"] .mode-switch-btn[data-set-mode="developer"] {
+  color: #ffffff;
+}
+
+.mode-glyph {
+  font-size: 10px;
+  line-height: 1;
+  opacity: 0.85;
+}
+
+.mode-glyph--code {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: -0.05em;
+}
+
+/* Smooth cross-fade feedback when switching mode */
+.mode-swap-anim {
+  animation: modeSwapIn 0.36s var(--ease-cinema) both;
+}
+
+@keyframes modeSwapIn {
+  from { opacity: 0.25; transform: translate3d(0, 6px, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+/* Connect shared brand accents to active mode variable */
 .logo-dot {
-  color: var(--accent-orange);
+  color: var(--mode-accent, var(--accent-orange));
   display: inline-block;
   margin-left: 1px;
+  transition: color 0.35s ease;
+}
+
+.header-resume-btn {
+  background: none;
+  border: none;
+  border-bottom: 1.5px solid var(--mode-accent-line, var(--accent-blue-line));
+  padding: 4px 2px 5px;
+  font-family: var(--font-sans);
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #fff;
+  cursor: pointer;
+  transition: border-color 0.25s ease, color 0.22s ease;
+}
+
+.dock-caption {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--mode-accent-soft, rgba(245, 158, 11, 0.72));
+  white-space: nowrap;
+  user-select: none;
+  padding-right: 4px;
+  transition: color 0.35s ease;
+}
+
+.portfolio-stage[data-mode="developer"] .hero-role {
+  font-family: var(--font-mono);
+  font-size: 15.5px;
+  color: #7dd3fc;
+  letter-spacing: 0.01em;
+}
+
+.portfolio-stage[data-mode="developer"] .bio-quote {
+  border-left-color: var(--mode-accent);
+}
+
+.portfolio-stage[data-mode="developer"] .tl-item::before,
+.portfolio-stage[data-mode="developer"] .project-highlights li::before {
+  background: var(--mode-accent);
+}
+
+.portfolio-stage[data-mode="developer"] .tl-period,
+.portfolio-stage[data-mode="developer"] .edu-years,
+.portfolio-stage[data-mode="developer"] .project-meta-line,
+.portfolio-stage[data-mode="developer"] .menu-pill-index {
+  color: var(--mode-accent-hi);
+}
+
+.portfolio-stage[data-mode="developer"] .project-idx-btn.is-active {
+  background: rgba(56, 189, 248, 0.20);
+  border-color: rgba(56, 189, 248, 0.58);
+}
+
+.portfolio-stage[data-mode="developer"] .pop-when {
+  background: rgba(56, 189, 248, 0.16);
+  color: #7dd3fc;
+  border-color: rgba(56, 189, 248, 0.38);
+}
+
+.portfolio-stage[data-mode="developer"] .submit-pill-btn:hover {
+  background: var(--mode-accent);
+  border-color: var(--mode-accent);
+  color: #06101c;
+}
+
+.portfolio-stage[data-mode="developer"] .field-input:focus,
+.portfolio-stage[data-mode="developer"] .field-textarea:focus,
+.portfolio-stage[data-mode="developer"] .custom-select.is-open .custom-select-trigger,
+.portfolio-stage[data-mode="developer"] .custom-select-trigger:focus-visible {
+  border-color: rgba(56, 189, 248, 0.78);
+}
+
+.portfolio-stage[data-mode="developer"] .custom-select.is-open .custom-select-chevron {
+  color: var(--mode-accent);
+}
+
+.portfolio-stage[data-mode="developer"] .mac-dot {
+  background: rgba(125, 211, 252, 0.85);
+}
+
+/* Mode visibility toggle helper — higher specificity guarantees only active mode shows */
+.portfolio-stage[data-mode="designer"] .mode-only-dev,
+body[data-mode="designer"] .mode-only-dev { display: none !important; }
+.portfolio-stage[data-mode="developer"] .mode-only-des,
+body[data-mode="developer"] .mode-only-des { display: none !important; }
+
+/* Sync Developer cyan accent on Resume modal (lives outside #portfolio-stage) */
+body[data-mode="developer"] #resume-modal .tool-btn.is-active {
+  background: rgba(56, 189, 248, 0.20);
+  border-color: rgba(56, 189, 248, 0.58);
+  color: #ffffff;
+}
+
+/* Education stack inside Developer Who's Here > Education */
+.edu-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.edu-score {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #7dd3fc;
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.30);
 }
 
 .logo-btn {
@@ -276,7 +563,7 @@ a {
 .header-right {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 18px;
 }
 
 .header-icon-btn {
@@ -306,7 +593,7 @@ a {
 .header-resume-btn {
   background: none;
   border: none;
-  border-bottom: 1.5px solid var(--accent-blue-line);
+  border-bottom: 1.5px solid var(--mode-accent-line, var(--accent-blue-line));
   padding: 4px 2px 5px;
   font-family: var(--font-sans);
   font-size: 14.5px;
@@ -618,10 +905,11 @@ a {
   font-weight: 700;
   letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: rgba(245, 158, 11, 0.72);
+  color: var(--mode-accent-soft, rgba(245, 158, 11, 0.72));
   white-space: nowrap;
   user-select: none;
   padding-right: 4px;
+  transition: color 0.35s ease;
 }
 
 .dock-right-spacer {
