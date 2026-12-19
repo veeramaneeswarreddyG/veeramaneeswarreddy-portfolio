@@ -1431,10 +1431,6 @@
     const expPane = document.getElementById('about-pane-experience');
     const eduPane = document.getElementById('about-pane-education');
     const structRes = document.getElementById('resume-view-structured');
-    const docRes = document.getElementById('resume-view-document');
-    const docTabBtn = document.querySelector('[data-resume-mode="document"]');
-    const structTabBtn = document.querySelector('[data-resume-mode="structured"]');
-    const zoomControls = document.getElementById('resume-zoom-controls');
 
     if (roleEl) roleEl.innerHTML = c.heroRole;
     if (tagEl) tagEl.innerHTML = c.heroTagline;
@@ -1445,26 +1441,6 @@
     if (expPane) expPane.innerHTML = c.expHtml;
     if (eduPane) eduPane.innerHTML = c.eduHtml;
     if (structRes) structRes.innerHTML = c.structuredResumeHtml;
-
-    // Resume modal defaults cleanly to Structured view in Developer Mode (since JPG is Designer resume)
-    const downloadLink = document.querySelector('#resume-modal a[download]');
-    if (isDev) {
-      if (docTabBtn) docTabBtn.style.display = 'none';
-      if (downloadLink) downloadLink.style.display = 'none';
-      docTabBtn?.classList.remove('is-active');
-      structTabBtn?.classList.add('is-active');
-      if (docRes) docRes.style.display = 'none';
-      if (structRes) structRes.style.display = 'block';
-      if (zoomControls) zoomControls.style.display = 'none';
-    } else {
-      if (docTabBtn) docTabBtn.style.display = '';
-      if (downloadLink) downloadLink.style.display = '';
-      docTabBtn?.classList.add('is-active');
-      structTabBtn?.classList.remove('is-active');
-      if (docRes) docRes.style.display = 'flex';
-      if (structRes) structRes.style.display = 'none';
-      if (zoomControls) zoomControls.style.display = 'inline-flex';
-    }
 
     rebuildScopeOptions(c.scopeOptions);
     buildSkillCapsules();
